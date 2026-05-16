@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: Trading Bot Orchestrator
+  short_description: Coordinate serious trading-bot workflows
+  default_prompt: Design or refine a trading bot workflow by coordinating research, validation, risk, sizing, execution realism, and review.
